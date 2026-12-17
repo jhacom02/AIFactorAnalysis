@@ -1,0 +1,12 @@
+﻿dataset_name,variable_name,raw_observations_in_window,valid_observations_in_window,common_ff3_dates,excluded_dates,missing_on_ff3_calendar,nonzero_excluded_returns,notes
+BAB,BAB,4369,4369,4211,158,0,158,percent 표시 형식이며 저장값은 소수다. 100으로 나누지 않음
+FRED_VIXCLS,VIX,4369,4244,4211,158,0,,FF3 거래일에 없는 FRED 날짜는 핵심 일간 데이터에 넣지 않는다. 원본은 유지한다.
+FRED_DFF,FED_FUNDS_RATE,6117,6117,4211,1906,0,,FF3 거래일에 없는 FRED 날짜는 핵심 일간 데이터에 넣지 않는다. 원본은 유지한다.
+FRED_DGS2,US2Y,4369,4189,4181,158,30,,FF3 거래일에 없는 FRED 날짜는 핵심 일간 데이터에 넣지 않는다. 원본은 유지한다.
+FRED_DGS10,US10Y,4369,4189,4181,158,30,,FF3 거래일에 없는 FRED 날짜는 핵심 일간 데이터에 넣지 않는다. 원본은 유지한다.
+FRED_T10Y2Y,TERM_SPREAD,4369,4189,4181,158,30,,FF3 거래일에 없는 FRED 날짜는 핵심 일간 데이터에 넣지 않는다. 원본은 유지한다.
+FRED_T10YIE,BREAKEVEN_10Y,4369,4189,4181,158,30,,FF3 거래일에 없는 FRED 날짜는 핵심 일간 데이터에 넣지 않는다. 원본은 유지한다.
+FRED_BAA10Y,BAA_SPREAD,4369,4184,4179,158,32,,FF3 거래일에 없는 FRED 날짜는 핵심 일간 데이터에 넣지 않는다. 원본은 유지한다.
+PORT6_BM_VW,BM_SMALL_LOW,,4211,4211,0,0,,FF3 달력에 왼쪽 정렬. 구성 포트폴리오 결측 때문에 팩터 행을 삭제하지 않음.
+PORT6_MOM_VW,MOM_SMALL_HIGH,,4211,4211,0,0,,FF3 달력에 왼쪽 정렬. 구성 포트폴리오 결측 때문에 팩터 행을 삭제하지 않음.
+PORT6_BM_EW,BM_SMALL_LOW,,4211,4211,0,0,,FF3 달력에 왼쪽 정렬. 구성 포트폴리오 결측 때문에 팩터 행을 삭제하지 않음.

@@ -1,0 +1,232 @@
+﻿dataset_name,variable_name,start_date,end_date,observations,valid_observations,missing_observations,missing_ratio,duplicate_dates,data_type,final_unit,transformation,verification_status,notes
+daily_factor_data.csv,MKT_RF,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_data.csv,MKT,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_data.csv,RF,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_data.csv,SMB,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_data.csv,HML,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_data.csv,MOM,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_data.csv,BAB,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,none,PASS,"외부 문헌도 AQR 팩터를 소수로 사용한다고 적지만, 이번 판단의 최종 근거는 로컬 XLSX다. 값의 크기는 단위 근거로 쓰지 않았다. Definition 시트 산식 문장 확인=False. XML 파서와 저장값 최대차=0.0."
+daily_factor_data.csv,RMW,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_data.csv,CMA,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_data.csv,SMB_FF5,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_data.csv,AI_PHASE,2010-01-04,2026-09-30,4211,4211,0,0.0,0,int64,integer or label,phase rule,PASS,
+daily_factor_data.csv,AI_PHASE_LABEL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,str,integer or label,phase rule,PASS,
+daily_factor_data.csv,POST_TRANSFORMER,2010-01-04,2026-09-30,4211,4211,0,0.0,0,int64,integer or label,phase rule,PASS,
+daily_factor_data.csv,POST_CHATGPT,2010-01-04,2026-09-30,4211,4211,0,0.0,0,int64,integer or label,phase rule,PASS,
+daily_factor_data.csv,POST_AGENTIC_AI,2010-01-04,2026-09-30,4211,4211,0,0.0,0,int64,integer or label,phase rule,PASS,
+daily_factor_data.csv,YEAR_2026,2010-01-04,2026-09-30,4211,4211,0,0.0,0,int64,integer or label,phase rule,PASS,
+daily_factor_data.csv,YEAR,2010-01-04,2026-09-30,4211,4211,0,0.0,0,int64,integer or label,phase rule,PASS,
+daily_factor_data.csv,MONTH,2010-01-04,2026-09-30,4211,4211,0,0.0,0,int64,integer or label,phase rule,PASS,
+daily_factor_data.csv,QUARTER,2010-01-04,2026-09-30,4211,4211,0,0.0,0,int64,integer or label,phase rule,PASS,
+daily_ff5_data.csv,MKT_RF_FF5,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_ff5_data.csv,SMB_FF5,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_ff5_data.csv,HML_FF5,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_ff5_data.csv,RMW,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_ff5_data.csv,CMA,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_ff5_data.csv,RF_FF5,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_vw.csv,BM_SMALL_LOW,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_vw.csv,BM_SMALL_NEUTRAL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_vw.csv,BM_SMALL_HIGH,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_vw.csv,BM_BIG_LOW,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_vw.csv,BM_BIG_NEUTRAL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_vw.csv,BM_BIG_HIGH,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_vw.csv,MOM_SMALL_LOW,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_vw.csv,MOM_SMALL_NEUTRAL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_vw.csv,MOM_SMALL_HIGH,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_vw.csv,MOM_BIG_LOW,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_vw.csv,MOM_BIG_NEUTRAL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_vw.csv,MOM_BIG_HIGH,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_vw.csv,SMB_LONG,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_vw.csv,SMB_SHORT,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_vw.csv,HML_LONG,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_vw.csv,HML_SHORT,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_vw.csv,MOM_LONG,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_vw.csv,MOM_SHORT,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_vw.csv,SMB_RECONSTRUCTED,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_vw.csv,HML_RECONSTRUCTED,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_vw.csv,MOM_RECONSTRUCTED,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_vw.csv,HML_SMALL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_vw.csv,HML_BIG,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_vw.csv,MOM_SMALL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_vw.csv,MOM_BIG,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_ew.csv,BM_SMALL_LOW,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_ew.csv,BM_SMALL_NEUTRAL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_ew.csv,BM_SMALL_HIGH,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_ew.csv,BM_BIG_LOW,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_ew.csv,BM_BIG_NEUTRAL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_ew.csv,BM_BIG_HIGH,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_ew.csv,MOM_SMALL_LOW,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_ew.csv,MOM_SMALL_NEUTRAL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_ew.csv,MOM_SMALL_HIGH,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_ew.csv,MOM_BIG_LOW,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_ew.csv,MOM_BIG_NEUTRAL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_ew.csv,MOM_BIG_HIGH,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_factor_portfolios_ew.csv,SMB_LONG,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_ew.csv,SMB_SHORT,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_ew.csv,HML_LONG,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_ew.csv,HML_SHORT,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_ew.csv,MOM_LONG,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_ew.csv,MOM_SHORT,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_ew.csv,SMB_RECONSTRUCTED,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_ew.csv,HML_RECONSTRUCTED,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_ew.csv,MOM_RECONSTRUCTED,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_ew.csv,HML_SMALL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_ew.csv,HML_BIG,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_ew.csv,MOM_SMALL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_factor_portfolios_ew.csv,MOM_BIG,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_portfolio_characteristics.csv,N_BM_SMALL_LOW,2010-01-04,2026-09-30,4211,4211,0,0.0,0,Int64,count,none,PASS,
+daily_portfolio_characteristics.csv,N_BM_SMALL_NEUTRAL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,Int64,count,none,PASS,
+daily_portfolio_characteristics.csv,N_BM_SMALL_HIGH,2010-01-04,2026-09-30,4211,4211,0,0.0,0,Int64,count,none,PASS,
+daily_portfolio_characteristics.csv,N_BM_BIG_LOW,2010-01-04,2026-09-30,4211,4211,0,0.0,0,Int64,count,none,PASS,
+daily_portfolio_characteristics.csv,N_BM_BIG_NEUTRAL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,Int64,count,none,PASS,
+daily_portfolio_characteristics.csv,N_BM_BIG_HIGH,2010-01-04,2026-09-30,4211,4211,0,0.0,0,Int64,count,none,PASS,
+daily_portfolio_characteristics.csv,AVGSIZE_BM_SMALL_LOW,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,original file unit,none,UNVERIFIED,금액 단위가 확인되지 않아 주분석에 사용하지 않는다.
+daily_portfolio_characteristics.csv,AVGSIZE_BM_SMALL_NEUTRAL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,original file unit,none,UNVERIFIED,금액 단위가 확인되지 않아 주분석에 사용하지 않는다.
+daily_portfolio_characteristics.csv,AVGSIZE_BM_SMALL_HIGH,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,original file unit,none,UNVERIFIED,금액 단위가 확인되지 않아 주분석에 사용하지 않는다.
+daily_portfolio_characteristics.csv,AVGSIZE_BM_BIG_LOW,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,original file unit,none,UNVERIFIED,금액 단위가 확인되지 않아 주분석에 사용하지 않는다.
+daily_portfolio_characteristics.csv,AVGSIZE_BM_BIG_NEUTRAL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,original file unit,none,UNVERIFIED,금액 단위가 확인되지 않아 주분석에 사용하지 않는다.
+daily_portfolio_characteristics.csv,AVGSIZE_BM_BIG_HIGH,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,original file unit,none,UNVERIFIED,금액 단위가 확인되지 않아 주분석에 사용하지 않는다.
+daily_macro_data.csv,VIX,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,index,none,PASS,지수 단위를 유지한다.
+daily_macro_data.csv,VIX_CHANGE,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,basis point or index point,previous FF3 trading day,PASS,
+daily_macro_data.csv,FED_FUNDS_RATE,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal rate,divide_by_100,PASS,소수로 변환한 금리 수준은 연율 금리이며 일간 수익률이 아니다.
+daily_macro_data.csv,FED_FUNDS_CHANGE_BP,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,basis point or index point,previous FF3 trading day,PASS,
+daily_macro_data.csv,US2Y,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,decimal rate,divide_by_100,PASS,소수로 변환한 금리 수준은 연율 금리이며 일간 수익률이 아니다.
+daily_macro_data.csv,US2Y_CHANGE_BP,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,basis point or index point,previous FF3 trading day,PASS,
+daily_macro_data.csv,US10Y,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,decimal rate,divide_by_100,PASS,소수로 변환한 금리 수준은 연율 금리이며 일간 수익률이 아니다.
+daily_macro_data.csv,US10Y_CHANGE_BP,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,basis point or index point,previous FF3 trading day,PASS,
+daily_macro_data.csv,TERM_SPREAD,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,decimal spread,divide_by_100,PASS,소수로 변환한 금리 수준은 연율 금리이며 일간 수익률이 아니다.
+daily_macro_data.csv,TERM_SPREAD_CHANGE_BP,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,basis point or index point,previous FF3 trading day,PASS,
+daily_macro_data.csv,BREAKEVEN_10Y,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,decimal rate,divide_by_100,PASS,소수로 변환한 금리 수준은 연율 금리이며 일간 수익률이 아니다.
+daily_macro_data.csv,BREAKEVEN_10Y_CHANGE_BP,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,basis point or index point,previous FF3 trading day,PASS,
+daily_macro_data.csv,BAA_SPREAD,2010-01-04,2026-09-30,4211,4179,32,0.00759914509617668,0,float64,decimal spread,divide_by_100,PASS,소수로 변환한 금리 수준은 연율 금리이며 일간 수익률이 아니다.
+daily_macro_data.csv,BAA_SPREAD_CHANGE_BP,2010-01-04,2026-09-30,4211,4147,64,0.01519829019235336,0,float64,basis point or index point,previous FF3 trading day,PASS,
+daily_macro_data.csv,VIX_LAG1,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,VIX_CHANGE_LAG1,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,FED_FUNDS_RATE_LAG1,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,FED_FUNDS_CHANGE_BP_LAG1,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,US2Y_LAG1,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,US2Y_CHANGE_BP_LAG1,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,US10Y_LAG1,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,US10Y_CHANGE_BP_LAG1,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,TERM_SPREAD_LAG1,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,TERM_SPREAD_CHANGE_BP_LAG1,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,BREAKEVEN_10Y_LAG1,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,BREAKEVEN_10Y_CHANGE_BP_LAG1,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,BAA_SPREAD_LAG1,2010-01-04,2026-09-30,4211,4179,32,0.00759914509617668,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,BAA_SPREAD_CHANGE_BP_LAG1,2010-01-04,2026-09-30,4211,4147,64,0.01519829019235336,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,VIX_LAG2,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,VIX_CHANGE_LAG2,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,FED_FUNDS_RATE_LAG2,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,FED_FUNDS_CHANGE_BP_LAG2,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,US2Y_LAG2,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,US2Y_CHANGE_BP_LAG2,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,US10Y_LAG2,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,US10Y_CHANGE_BP_LAG2,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,TERM_SPREAD_LAG2,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,TERM_SPREAD_CHANGE_BP_LAG2,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,BREAKEVEN_10Y_LAG2,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,BREAKEVEN_10Y_CHANGE_BP_LAG2,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,BAA_SPREAD_LAG2,2010-01-04,2026-09-30,4211,4179,32,0.00759914509617668,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_macro_data.csv,BAA_SPREAD_CHANGE_BP_LAG2,2010-01-04,2026-09-30,4211,4147,64,0.01519829019235336,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+auxiliary_monthly_macro_data.csv,CPI,2010-01-01,2026-09-01,201,200,1,0.004975124378109453,0,float64,index,none,WARNING,2025-10 CPIAUCSL과 UNRATE 공란은 미국 연방정부 셧다운에 따른 미공표다. 보간하지 않는다.
+auxiliary_monthly_macro_data.csv,CPI_YOY,2010-01-01,2026-09-01,201,200,1,0.004975124378109453,0,float64,decimal rate,value_t / value_t-12months - 1,WARNING,2025-10 CPIAUCSL과 UNRATE 공란은 미국 연방정부 셧다운에 따른 미공표다. 보간하지 않는다.
+auxiliary_monthly_macro_data.csv,UNEMPLOYMENT_RATE,2010-01-01,2026-09-01,201,200,1,0.004975124378109453,0,float64,decimal rate,divide_by_100,WARNING,2025-10 CPIAUCSL과 UNRATE 공란은 미국 연방정부 셧다운에 따른 미공표다. 보간하지 않는다.
+auxiliary_monthly_macro_data.csv,UNEMPLOYMENT_CHANGE_BP,2010-01-01,2026-09-01,201,199,2,0.009950248756218905,0,float64,basis point,(rate_t - rate_t-1month) × 10000,WARNING,2025-10 CPIAUCSL과 UNRATE 공란은 미국 연방정부 셧다운에 따른 미공표다. 보간하지 않는다.
+auxiliary_monthly_macro_data.csv,INDUSTRIAL_PRODUCTION,2010-01-01,2026-09-01,201,201,0,0.0,0,float64,index,none,PASS,저빈도 원자료를 일간으로 확대하지 않는다.
+auxiliary_monthly_macro_data.csv,INDUSTRIAL_PRODUCTION_YOY,2010-01-01,2026-09-01,201,201,0,0.0,0,float64,decimal rate,value_t / value_t-12months - 1,PASS,저빈도 원자료를 일간으로 확대하지 않는다.
+auxiliary_weekly_macro_data.csv,value,2010-01-01,2026-09-30,3496,3496,0,0.0,0,float64,,,PASS,긴 형식이라 날짜는 변수별로 보존한다. 중복 수는 변수 내부 기준이다.
+auxiliary_weekly_macro_data.csv,variable_name,2010-01-01,2026-09-30,3496,3496,0,0.0,0,str,,,PASS,긴 형식이라 날짜는 변수별로 보존한다. 중복 수는 변수 내부 기준이다.
+auxiliary_weekly_macro_data.csv,source_file,2010-01-01,2026-09-30,3496,3496,0,0.0,0,str,,,PASS,긴 형식이라 날짜는 변수별로 보존한다. 중복 수는 변수 내부 기준이다.
+auxiliary_weekly_macro_data.csv,observation_weekday,2010-01-01,2026-09-30,3496,3496,0,0.0,0,str,,,PASS,긴 형식이라 날짜는 변수별로 보존한다. 중복 수는 변수 내부 기준이다.
+ai_events.csv,effective_trading_date,2017-06-12,2025-07-17,8,8,0,0.0,0,datetime64[ns],,,PASS,
+ai_events.csv,event_name,2017-06-12,2025-07-17,8,8,0,0.0,0,str,,,PASS,
+ai_events.csv,company,2017-06-12,2025-07-17,8,8,0,0.0,0,str,,,PASS,
+ai_events.csv,category,2017-06-12,2025-07-17,8,8,0,0.0,0,str,,,PASS,
+ai_events.csv,source_url,2017-06-12,2025-07-17,8,8,0,0.0,0,str,,,PASS,
+ai_events.csv,description,2017-06-12,2025-07-17,8,8,0,0.0,0,str,,,PASS,
+daily_analysis_data.csv,MKT_RF,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,MKT,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_analysis_data.csv,RF,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,SMB,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,HML,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,MOM,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,BAB,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,none,PASS,"외부 문헌도 AQR 팩터를 소수로 사용한다고 적지만, 이번 판단의 최종 근거는 로컬 XLSX다. 값의 크기는 단위 근거로 쓰지 않았다. Definition 시트 산식 문장 확인=False. XML 파서와 저장값 최대차=0.0."
+daily_analysis_data.csv,RMW,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,CMA,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,SMB_FF5,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,AI_PHASE,2010-01-04,2026-09-30,4211,4211,0,0.0,0,int64,integer or label,phase rule,PASS,
+daily_analysis_data.csv,AI_PHASE_LABEL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,str,integer or label,phase rule,PASS,
+daily_analysis_data.csv,POST_TRANSFORMER,2010-01-04,2026-09-30,4211,4211,0,0.0,0,int64,integer or label,phase rule,PASS,
+daily_analysis_data.csv,POST_CHATGPT,2010-01-04,2026-09-30,4211,4211,0,0.0,0,int64,integer or label,phase rule,PASS,
+daily_analysis_data.csv,POST_AGENTIC_AI,2010-01-04,2026-09-30,4211,4211,0,0.0,0,int64,integer or label,phase rule,PASS,
+daily_analysis_data.csv,YEAR_2026,2010-01-04,2026-09-30,4211,4211,0,0.0,0,int64,integer or label,phase rule,PASS,
+daily_analysis_data.csv,YEAR,2010-01-04,2026-09-30,4211,4211,0,0.0,0,int64,integer or label,phase rule,PASS,
+daily_analysis_data.csv,MONTH,2010-01-04,2026-09-30,4211,4211,0,0.0,0,int64,integer or label,phase rule,PASS,
+daily_analysis_data.csv,QUARTER,2010-01-04,2026-09-30,4211,4211,0,0.0,0,int64,integer or label,phase rule,PASS,
+daily_analysis_data.csv,BM_SMALL_LOW,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,BM_SMALL_NEUTRAL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,BM_SMALL_HIGH,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,BM_BIG_LOW,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,BM_BIG_NEUTRAL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,BM_BIG_HIGH,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,MOM_SMALL_LOW,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,MOM_SMALL_NEUTRAL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,MOM_SMALL_HIGH,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,MOM_BIG_LOW,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,MOM_BIG_NEUTRAL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,MOM_BIG_HIGH,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal return,divide_by_100,PASS,"공식 연구용 파일의 수익률은 퍼센트다. 로컬 CSV 설명문에는 percent 문장이 없어 Step 1의 파일 내부 근거는 UNVERIFIED로 남는다. 변환은 공식 라이브러리 정의를 따르고, 외부 문헌은 보조 근거로만 기록한다."
+daily_analysis_data.csv,SMB_LONG,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_analysis_data.csv,SMB_SHORT,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_analysis_data.csv,HML_LONG,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_analysis_data.csv,HML_SHORT,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_analysis_data.csv,MOM_LONG,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_analysis_data.csv,MOM_SHORT,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_analysis_data.csv,SMB_RECONSTRUCTED,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_analysis_data.csv,HML_RECONSTRUCTED,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_analysis_data.csv,MOM_RECONSTRUCTED,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_analysis_data.csv,HML_SMALL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_analysis_data.csv,HML_BIG,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_analysis_data.csv,MOM_SMALL,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_analysis_data.csv,MOM_BIG,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,,,PASS,
+daily_analysis_data.csv,VIX,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,index,none,PASS,지수 단위를 유지한다.
+daily_analysis_data.csv,VIX_CHANGE,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,basis point or index point,previous FF3 trading day,PASS,
+daily_analysis_data.csv,FED_FUNDS_RATE,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,decimal rate,divide_by_100,PASS,소수로 변환한 금리 수준은 연율 금리이며 일간 수익률이 아니다.
+daily_analysis_data.csv,FED_FUNDS_CHANGE_BP,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,basis point or index point,previous FF3 trading day,PASS,
+daily_analysis_data.csv,US2Y,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,decimal rate,divide_by_100,PASS,소수로 변환한 금리 수준은 연율 금리이며 일간 수익률이 아니다.
+daily_analysis_data.csv,US2Y_CHANGE_BP,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,basis point or index point,previous FF3 trading day,PASS,
+daily_analysis_data.csv,US10Y,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,decimal rate,divide_by_100,PASS,소수로 변환한 금리 수준은 연율 금리이며 일간 수익률이 아니다.
+daily_analysis_data.csv,US10Y_CHANGE_BP,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,basis point or index point,previous FF3 trading day,PASS,
+daily_analysis_data.csv,TERM_SPREAD,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,decimal spread,divide_by_100,PASS,소수로 변환한 금리 수준은 연율 금리이며 일간 수익률이 아니다.
+daily_analysis_data.csv,TERM_SPREAD_CHANGE_BP,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,basis point or index point,previous FF3 trading day,PASS,
+daily_analysis_data.csv,BREAKEVEN_10Y,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,decimal rate,divide_by_100,PASS,소수로 변환한 금리 수준은 연율 금리이며 일간 수익률이 아니다.
+daily_analysis_data.csv,BREAKEVEN_10Y_CHANGE_BP,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,basis point or index point,previous FF3 trading day,PASS,
+daily_analysis_data.csv,BAA_SPREAD,2010-01-04,2026-09-30,4211,4179,32,0.00759914509617668,0,float64,decimal spread,divide_by_100,PASS,소수로 변환한 금리 수준은 연율 금리이며 일간 수익률이 아니다.
+daily_analysis_data.csv,BAA_SPREAD_CHANGE_BP,2010-01-04,2026-09-30,4211,4147,64,0.01519829019235336,0,float64,basis point or index point,previous FF3 trading day,PASS,
+daily_analysis_data.csv,VIX_LAG1,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,VIX_CHANGE_LAG1,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,FED_FUNDS_RATE_LAG1,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,FED_FUNDS_CHANGE_BP_LAG1,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,US2Y_LAG1,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,US2Y_CHANGE_BP_LAG1,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,US10Y_LAG1,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,US10Y_CHANGE_BP_LAG1,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,TERM_SPREAD_LAG1,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,TERM_SPREAD_CHANGE_BP_LAG1,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,BREAKEVEN_10Y_LAG1,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,BREAKEVEN_10Y_CHANGE_BP_LAG1,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,BAA_SPREAD_LAG1,2010-01-04,2026-09-30,4211,4179,32,0.00759914509617668,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,BAA_SPREAD_CHANGE_BP_LAG1,2010-01-04,2026-09-30,4211,4147,64,0.01519829019235336,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,VIX_LAG2,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,VIX_CHANGE_LAG2,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,FED_FUNDS_RATE_LAG2,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,FED_FUNDS_CHANGE_BP_LAG2,2010-01-04,2026-09-30,4211,4211,0,0.0,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,US2Y_LAG2,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,US2Y_CHANGE_BP_LAG2,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,US10Y_LAG2,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,US10Y_CHANGE_BP_LAG2,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,TERM_SPREAD_LAG2,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,TERM_SPREAD_CHANGE_BP_LAG2,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,BREAKEVEN_10Y_LAG2,2010-01-04,2026-09-30,4211,4181,30,0.007124198527665638,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,BREAKEVEN_10Y_CHANGE_BP_LAG2,2010-01-04,2026-09-30,4211,4151,60,0.014248397055331275,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,BAA_SPREAD_LAG2,2010-01-04,2026-09-30,4211,4179,32,0.00759914509617668,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
+daily_analysis_data.csv,BAA_SPREAD_CHANGE_BP_LAG2,2010-01-04,2026-09-30,4211,4147,64,0.01519829019235336,0,float64,lag of source variable,FF3 calendar shift,PASS,직전 분석 거래일과의 대조 결과
