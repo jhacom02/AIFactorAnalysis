@@ -57,6 +57,7 @@ Step 8-2는 저장된 백테스트 경로로 전략 간 수익률 기여를 분�
 | 경로 | 내용 |
 | --- | --- |
 | `ai_factor_analysis.ipynb` | Step 1 검증부터 Step 8-2 추가분석까지. 165셀 |
+| `analysis_summary.md` | 최종 보고서 요약 |
 | `outputs/tables/portfolio_*.csv` | Portfolio Redesign 표 31개 |
 | `outputs/figures/portfolio_*.png` | Portfolio Redesign 그림 15개, 300dpi |
 | `outputs/models/portfolio_backtest_config.json` | Step 7 주분석 설정 |
