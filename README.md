@@ -34,39 +34,43 @@
 
 ## 노트북 범위
 
-Step 1은 원본 18개 파일의 구조, 빈도, 기간, 결측, 공통 표본을 검증한다. 월간·주간 원자료의 가용기간 기록은 그대로 둔다.
+노트북은 158셀이다. 목차는 데이터(2장), 분석 과정(3장), 결과 해석(4장)이다. 결과 셀은 해당 분석 바로 뒤에 둔다. 서면 요약은 `analysis_summary.md`다.
 
-Step 2는 변수 정의와 일간 전처리다. 수익률은 소수로 통일하고, 월간 팩터 데이터셋은 만들지 않는다. 월간·주간 거시경제 자료는 원래 빈도의 보조 파일로만 저장한다.
+2장은 원본 18개 파일의 구조, 빈도, 기간, 결측, 공통 표본을 검증하고 대상 팩터를 정의한다. 월간·주간 원자료의 가용기간 기록은 그대로 둔다.
 
-Step 3는 일간 자료의 탐색적 분석이다. 기초통계, 누적·연도별 성과, rolling 수익률과 변동성, AI 국면, 구성 포트폴리오, 상관, 일간 거시변수, 2026년 1~9월 비교를 계산한다.
+3.1은 변수 정의와 일간 전처리다. 수익률은 소수로 통일하고, 월간 팩터 데이터셋은 만들지 않는다. 월간·주간 거시경제 자료는 원래 빈도의 보조 파일로만 저장한다.
 
-Step 4는 팩터 프리미엄의 HAC 평균 차이, Holm 보정, block bootstrap, 구성 포트폴리오 분해, 시장모형 알파까지다.
+3.2와 4.1은 일간 탐색적 분석이다. 기초통계, 누적·연도별 성과, rolling 수익률과 변동성, AI 국면, 구성 포트폴리오, 상관, 일간 거시변수를 본다.
 
-Step 5는 다요인 leave-one-out 회귀, ChatGPT·Agentic 전후 Alpha와 Beta 변화, 성과분해, Rolling Alpha·Beta, 거시 통제회귀, 2026년 1~9월 비교까지다. 주 벤치마크는 시장, 다른 핵심 팩터, RMW, CMA를 넣고 종속 팩터 자신은 뺀 Model 3이다.
+3.3과 4.2는 팩터 프리미엄의 HAC 평균 차이, Holm 보정, block bootstrap, 구성 포트폴리오 분해, 시장모형 알파다.
 
-Step 6는 변동성·상관의 block bootstrap, 시장 하락일 성과, Downside Beta, 1일 Historical VaR·Expected Shortfall, Drawdown, 동일비중 팩터 익스포저의 위험기여도, 2026년 1~9월 위험 비교까지다.
+3.4와 4.3은 다요인 leave-one-out 회귀, ChatGPT 전후 Alpha와 Beta, 성과분해, Rolling Alpha·Beta, 거시 통제회귀다. 주 벤치마크는 시장, 다른 핵심 팩터, RMW, CMA를 넣고 종속 팩터 자신은 뺀 Model 3이다.
 
-Step 7는 동일비중, 최소분산, 균등 위험기여, Alpha-Aware 위험예산의 분기 Walk-forward 백테스트다. 추정은 의사결정일 이전 756거래일이고, 거래비용 0·10·25·50bp를 함께 계산한다.
+3.5와 4.4는 변동성·상관의 block bootstrap, 시장 하락일 성과, Downside Beta, 1일 Historical VaR·Expected Shortfall, Drawdown, 동일비중 익스포저의 위험기여도다.
 
-Step 8는 그 설정을 유지한 채 기준일, 표본 창, Placebo 구간, 코로나19 제외, 팩터 정의, 추정기간, 리밸런싱 주기, 비중 상한, Alpha 파라미터, 공분산 축소를 하나씩만 바꾼다. 가장 높은 Sharpe를 새 기준으로 고르지 않는다.
+4.5는 2026년 1~9월 집중 분석이다. 시장 환경은 3.2, 프리미엄은 3.3, 위험은 3.5 흐름 안에 계산한다.
 
-Step 8-2는 저장된 백테스트 경로로 전략 간 수익률 기여를 분해하고, 2026년 위험예산 이탈을 변동성과 상관의 효과로 나누며, 공통 벤치마크에서 팩터별 Alpha 변화량이 같은지 검정한다.
+3.6과 4.6은 동일비중, 최소분산, 위험균등배분, Alpha-Aware ERC, 고정 ERC의 분기 Walk-forward 백테스트다. 기간은 2017-01-03~2026-09-30이고, 추정은 의사결정일 이전 756거래일, 목표비중은 0~50%, 기본 거래비용은 25bp다. 거래비용 0·10·25·50bp도 함께 계산한다.
+
+3.7과 4.7은 그 설정을 유지한 채 기준일, 표본 창, Placebo 구간, 코로나19 제외, 팩터 정의, 추정기간, 리밸런싱 주기, 비중 상한, Alpha 파라미터, 공분산 축소를 하나씩만 바꾼다. 가장 높은 Sharpe를 새 기준으로 고르지 않는다. Placebo 구간은 서로 겹치므로 인과 검정으로 쓰지 않는다.
+
+마지막 보완 분석은 4.2·4.6·4.7에 대응한다. 공통 벤치마크에서 팩터별 Alpha 변화량이 같은지 검정하고, 저장된 백테스트 경로로 전략 간 수익률 기여를 분해하며, 2026년 위험예산 이탈을 변동성과 상관의 효과로 나눈다.
 
 ## 산출물
 
 | 경로 | 내용 |
 | --- | --- |
-| `ai_factor_analysis.ipynb` | Step 1 검증부터 Step 8-2 추가분석까지. 165셀 |
+| `ai_factor_analysis.ipynb` | 2장 데이터, 3장 분석, 4장 결과와 보완 분석. 158셀 |
 | `analysis_summary.md` | 최종 보고서 요약 |
-| `outputs/tables/portfolio_*.csv` | Portfolio Redesign 표 31개 |
-| `outputs/figures/portfolio_*.png` | Portfolio Redesign 그림 15개, 300dpi |
-| `outputs/models/portfolio_backtest_config.json` | Step 7 주분석 설정 |
-| `outputs/tables/robustness_*.csv` | Step 8 강건성 표 51개 |
-| `outputs/figures/robustness_*.png` | Step 8 강건성 그림 20개, 300dpi |
-| `outputs/models/robustness_analysis_config.json` | Step 8 민감도 설정 |
-| `outputs/tables/additional_*.csv` | Step 8-2 추가분석 표 21개 |
-| `outputs/figures/additional_*.png` | Step 8-2 추가분석 그림 10개, 300dpi |
-| `outputs/additional_analysis_report_handoff.md` | Step 8-2 보고서 전달 메모 |
+| `outputs/tables/portfolio_*.csv` | 3.6 포트폴리오 표 31개 |
+| `outputs/figures/portfolio_*.png` | 3.6 포트폴리오 그림 15개, 300dpi |
+| `outputs/models/portfolio_backtest_config.json` | 3.6 주분석 설정 |
+| `outputs/tables/robustness_*.csv` | 3.7 강건성 표 51개 |
+| `outputs/figures/robustness_*.png` | 3.7 강건성 그림 20개, 300dpi |
+| `outputs/models/robustness_analysis_config.json` | 3.7 민감도 설정 |
+| `outputs/tables/additional_*.csv` | 4.2·4.6·4.7 보완 표 21개 |
+| `outputs/figures/additional_*.png` | 4.2·4.6·4.7 보완 그림 10개, 300dpi |
+| `outputs/additional_analysis_report_handoff.md` | 보완 분석 전달 메모 |
 | `outputs/tables/risk_*.csv` | Risk Analysis 표 39개 |
 | `outputs/figures/risk_*.png` | Risk Analysis 그림 19개, 300dpi |
 | `outputs/tables/beta_*.csv` | Beta Analysis 표 53개 |
