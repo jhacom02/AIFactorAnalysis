@@ -6,7 +6,7 @@
 
 대상 팩터는 SMB, HML, MOM, BAB다. 주분석 SMB는 FF3 SMB이고, FF5 SMB는 민감도 분석용으로만 보관한다.
 
-`src/`에 아래 출처에서 받은 파일을 두고 실행한다.
+`data/raw/`에 아래 출처에서 받은 파일을 두고 실행한다.
 
 - Kenneth French Data Library: https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html
 - AQR Betting Against Beta (Daily): https://www.aqr.com/Insights/Datasets/Betting-Against-Beta-Equity-Factors-Daily
@@ -14,7 +14,7 @@
 
 ## 실행 방법
 
-작업 디렉터리는 `BigData`로 둔다. 노트북은 이 위치에서 `src/`와 `ai_factor_analysis.ipynb`를 함께 찾는다.
+작업 디렉터리는 프로젝트 루트로 둔다. 노트북은 이 위치에서 `data/raw/`와 `ai_factor_analysis.ipynb`를 함께 찾는다.
 
 필요한 라이브러리는 `requirements.txt`에 있다.
 
@@ -75,14 +75,14 @@ Step 8-2는 저장된 백테스트 경로로 전략 간 수익률 기여를 분�
 | `outputs/figures/alpha_*.png` | Alpha Analysis 그림 20개, 300dpi |
 | `outputs/tables/eda_*.csv` | EDA 통계표 23개 |
 | `outputs/figures/eda_*.png` | EDA 그림 31개, 300dpi |
-| `data/source_list.csv` | 원본 18개 파일의 출처와 해시 |
-| `data/data_dictionary.csv` | 원본 변수 사전 |
-| `data/data_validation.csv` | 원본 변수별 검증 |
-| `data/unit_validation.csv` | 단위 근거와 변환 |
-| `data/preprocessing_validation.csv` | 전처리 후 기간과 결측 |
-| `data/calendar_alignment.csv` | FF3 달력과의 공통·제외 날짜 |
-| `data/bab_excluded_dates.csv` | 핵심 달력에서 제외된 BAB 날짜 |
-| `data/processed_data_dictionary.csv` | 전처리 변수 사전 |
+| `data/validation/source_list.csv` | 원본 18개 파일의 출처와 해시 |
+| `data/validation/data_dictionary.csv` | 원본 변수 사전 |
+| `data/validation/data_validation.csv` | 원본 변수별 검증 |
+| `data/validation/unit_validation.csv` | 단위 근거와 변환 |
+| `data/validation/preprocessing_validation.csv` | 전처리 후 기간과 결측 |
+| `data/validation/calendar_alignment.csv` | FF3 달력과의 공통·제외 날짜 |
+| `data/validation/bab_excluded_dates.csv` | 핵심 달력에서 제외된 BAB 날짜 |
+| `data/validation/processed_data_dictionary.csv` | 전처리 변수 사전 |
 | `data/processed/daily_analysis_data.csv` | 일간 통합 분석 데이터 |
 | `data/processed/daily_factor_data.csv` | 핵심 일간 팩터와 AI 국면 |
 | `data/processed/daily_ff5_data.csv` | FF5 일간 변수 |
